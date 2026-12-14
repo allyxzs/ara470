@@ -1,0 +1,4 @@
+#!/bin/sh
+# ARA 470 Timão — lançador local (Python stdlib, sem rede).
+RAIZ=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+PYTHONPATH="$RAIZ/src${PYTHONPATH:+:$PYTHONPATH}" exec python3 -m timao.cli "$@"
