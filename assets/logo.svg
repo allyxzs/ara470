@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+<rect width="240" height="240" rx="24" fill="#2e3d4d"/>
+<line x1="172.0" y1="120.0" x2="224.0" y2="120.0" stroke="#96602c" stroke-width="11" stroke-linecap="round"/>
+<circle cx="224.0" cy="120.0" r="9" fill="#b08a3e"/>
+<line x1="156.8" y1="156.8" x2="193.5" y2="193.5" stroke="#96602c" stroke-width="11" stroke-linecap="round"/>
+<circle cx="193.5" cy="193.5" r="9" fill="#b08a3e"/>
+<line x1="120.0" y1="172.0" x2="120.0" y2="224.0" stroke="#96602c" stroke-width="11" stroke-linecap="round"/>
+<circle cx="120.0" cy="224.0" r="9" fill="#b08a3e"/>
+<line x1="83.2" y1="156.8" x2="46.5" y2="193.5" stroke="#96602c" stroke-width="11" stroke-linecap="round"/>
+<circle cx="46.5" cy="193.5" r="9" fill="#b08a3e"/>
+<line x1="68.0" y1="120.0" x2="16.0" y2="120.0" stroke="#96602c" stroke-width="11" stroke-linecap="round"/>
+<circle cx="16.0" cy="120.0" r="9" fill="#b08a3e"/>
+<line x1="83.2" y1="83.2" x2="46.5" y2="46.5" stroke="#96602c" stroke-width="11" stroke-linecap="round"/>
+<circle cx="46.5" cy="46.5" r="9" fill="#b08a3e"/>
+<line x1="120.0" y1="68.0" x2="120.0" y2="16.0" stroke="#96602c" stroke-width="11" stroke-linecap="round"/>
+<circle cx="120.0" cy="16.0" r="9" fill="#b08a3e"/>
+<line x1="156.8" y1="83.2" x2="193.5" y2="46.5" stroke="#96602c" stroke-width="11" stroke-linecap="round"/>
+<circle cx="193.5" cy="46.5" r="9" fill="#b08a3e"/>
+<circle cx="120" cy="120" r="74" fill="none" stroke="#7a4a21" stroke-width="15"/>
+<circle cx="120" cy="120" r="22" fill="#b08a3e" stroke="#6e5220" stroke-width="3"/>
+<circle cx="120" cy="120" r="7" fill="#5d3a17"/></svg>

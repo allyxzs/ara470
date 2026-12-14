@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="494" viewBox="0 0 820 494">
+<rect width="820" height="494" fill="#f3ead8"/>
+<rect x="0" y="0" width="820" height="64" fill="#2e3d4d"/>
+<text x="28" y="40" font-family="Georgia,serif" font-size="24" fill="#f3ead8">ARA 470 Timão — achados por regra (demo)</text>
+<text x="792" y="40" text-anchor="end" font-family="Georgia,serif" font-size="20" fill="#e8c87a">nota 24/100</text>
+<text x="28" y="112" font-family="monospace" font-size="14" fill="#2e3d4d">imagem-sem-fixo</text>
+<rect x="320" y="96" width="430" height="20" fill="#c98a2d"/>
+<text x="760" y="112" font-family="monospace" font-size="14" fill="#2e3d4d">1</text>
+<text x="28" y="146" font-family="monospace" font-size="14" fill="#2e3d4d">ingress-sem-tls</text>
+<rect x="320" y="130" width="430" height="20" fill="#c98a2d"/>
+<text x="760" y="146" font-family="monospace" font-size="14" fill="#2e3d4d">1</text>
+<text x="28" y="180" font-family="monospace" font-size="14" fill="#2e3d4d">namespace-default</text>
+<rect x="320" y="164" width="430" height="20" fill="#5d7a52"/>
+<text x="760" y="180" font-family="monospace" font-size="14" fill="#2e3d4d">1</text>
+<text x="28" y="214" font-family="monospace" font-size="14" fill="#2e3d4d">replica-unica</text>
+<rect x="320" y="198" width="430" height="20" fill="#c98a2d"/>
+<text x="760" y="214" font-family="monospace" font-size="14" fill="#2e3d4d">1</text>
+<text x="28" y="248" font-family="monospace" font-size="14" fill="#2e3d4d">roda-root</text>
+<rect x="320" y="232" width="430" height="20" fill="#a63d2a"/>
+<text x="760" y="248" font-family="monospace" font-size="14" fill="#2e3d4d">1</text>
+<text x="28" y="282" font-family="monospace" font-size="14" fill="#2e3d4d">secret-em-texto</text>
+<rect x="320" y="266" width="430" height="20" fill="#a63d2a"/>
+<text x="760" y="282" font-family="monospace" font-size="14" fill="#2e3d4d">1</text>
+<text x="28" y="316" font-family="monospace" font-size="14" fill="#2e3d4d">sem-livenessProbe</text>
+<rect x="320" y="300" width="430" height="20" fill="#c98a2d"/>
+<text x="760" y="316" font-family="monospace" font-size="14" fill="#2e3d4d">1</text>
+<text x="28" y="350" font-family="monospace" font-size="14" fill="#2e3d4d">sem-pdb</text>
+<rect x="320" y="334" width="430" height="20" fill="#5d7a52"/>
+<text x="760" y="350" font-family="monospace" font-size="14" fill="#2e3d4d">1</text>
+<text x="28" y="384" font-family="monospace" font-size="14" fill="#2e3d4d">sem-readinessProbe</text>
+<rect x="320" y="368" width="430" height="20" fill="#c98a2d"/>
+<text x="760" y="384" font-family="monospace" font-size="14" fill="#2e3d4d">1</text>
+<text x="28" y="418" font-family="monospace" font-size="14" fill="#2e3d4d">sem-recursos</text>
+<rect x="320" y="402" width="430" height="20" fill="#c98a2d"/>
+<text x="760" y="418" font-family="monospace" font-size="14" fill="#2e3d4d">1</text>
+<text x="28" y="452" font-family="monospace" font-size="14" fill="#2e3d4d">service-orfao</text>
+<rect x="320" y="436" width="430" height="20" fill="#a63d2a"/>
+<text x="760" y="452" font-family="monospace" font-size="14" fill="#2e3d4d">1</text>
+<text x="28" y="480" font-family="Georgia,serif" font-size="13" fill="#6b5a43">Cada pod, no seu rumo — auditoria 100% local, sem falar com cluster.</text>
+</svg>
